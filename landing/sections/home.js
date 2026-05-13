@@ -11,16 +11,16 @@ export function initHome() {
 
       <!-- Decoración fondo -->
       <div class="home-bg-decoration">
-        <img src="../images/dino-verde.png"    class="deco deco-dino-1"    alt="" aria-hidden="true" />
-        <img src="../images/fantasma.png"      class="deco deco-ghost-1"   alt="" aria-hidden="true" />
-        <img src="../images/dino-azul.png"     class="deco deco-dino-2"    alt="" aria-hidden="true" />
-        <img src="../images/fantasma-2.png"    class="deco deco-ghost-2"   alt="" aria-hidden="true" />
+        <img src="images/dino-verde.png"    class="deco deco-dino-1"    alt="" aria-hidden="true" />
+        <img src="images/fantasma.png"      class="deco deco-ghost-1"   alt="" aria-hidden="true" />
+        <img src="images/dino-azul.png"     class="deco deco-dino-2"    alt="" aria-hidden="true" />
+        <img src="images/fantasma-2.png"    class="deco deco-ghost-2"   alt="" aria-hidden="true" />
         
         <!-- Nuevas decoraciones flotantes -->
-        <img src="../images/humo-fantasma.webp"   class="deco-float home-bg-deco-1" alt="" aria-hidden="true" />
-        <img src="../images/huella-dino.png"      class="deco-float home-bg-deco-2" alt="" aria-hidden="true" />
-        <img src="../images/humo-fantasma-2.webp" class="deco-float home-bg-deco-3" alt="" aria-hidden="true" />
-        <img src="../images/huella-dino-2.webp"   class="deco-float home-bg-deco-4" alt="" aria-hidden="true" />
+        <img src="images/humo-fantasma.webp"   class="deco-float home-bg-deco-1" alt="" aria-hidden="true" />
+        <img src="images/huella-dino.png"      class="deco-float home-bg-deco-2" alt="" aria-hidden="true" />
+        <img src="images/humo-fantasma-2.webp" class="deco-float home-bg-deco-3" alt="" aria-hidden="true" />
+        <img src="images/huella-dino-2.webp"   class="deco-float home-bg-deco-4" alt="" aria-hidden="true" />
       </div>
 
       <!-- Contenido central -->
@@ -47,10 +47,10 @@ export function initHome() {
           </div>
           
           <div class="home-collage">
-            <div class="collage-item item-1"><img src="../images/nosotros-1.jpeg" alt="Nosotros 1" /></div>
-            <div class="collage-item item-2"><img src="../images/nosotros-2.jpeg" alt="Nosotros 2" /></div>
-            <div class="collage-item item-3"><img src="../images/nosotros-3.jpeg" alt="Nosotros 3" /></div>
-            <div class="collage-item item-4"><img src="../images/nosotros-4.jpeg" alt="Nosotros 4" /></div>
+            <div class="collage-item item-1"><img src="images/nosotros-1.jpeg" alt="Nosotros 1" /></div>
+            <div class="collage-item item-2"><img src="images/nosotros-2.jpeg" alt="Nosotros 2" /></div>
+            <div class="collage-item item-3"><img src="images/nosotros-3.jpeg" alt="Nosotros 3" /></div>
+            <div class="collage-item item-4"><img src="images/nosotros-4.jpeg" alt="Nosotros 4" /></div>
           </div>
         </div>
 

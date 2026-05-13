@@ -11,20 +11,20 @@ export function initGallery() {
     <div class="gallery-wrapper section">
     
       <!-- Decoraciones flotantes de fondo -->
-      <img src="../images/humo-fantasma.webp"   class="deco-float gallery-bg-deco-1" alt="" aria-hidden="true" />
-      <img src="../images/huella-dino.png"      class="deco-float gallery-bg-deco-2" alt="" aria-hidden="true" />
-      <img src="../images/humo-fantasma-2.webp" class="deco-float gallery-bg-deco-3" alt="" aria-hidden="true" />
-      <img src="../images/huella-dino-2.webp"   class="deco-float gallery-bg-deco-4" alt="" aria-hidden="true" />
+      <img src="images/humo-fantasma.webp"   class="deco-float gallery-bg-deco-1" alt="" aria-hidden="true" />
+      <img src="images/huella-dino.png"      class="deco-float gallery-bg-deco-2" alt="" aria-hidden="true" />
+      <img src="images/humo-fantasma-2.webp" class="deco-float gallery-bg-deco-3" alt="" aria-hidden="true" />
+      <img src="images/huella-dino-2.webp"   class="deco-float gallery-bg-deco-4" alt="" aria-hidden="true" />
 
       <!-- Header -->
       <div class="gallery-header">
-        <img src="../images/dino-amor-verde.png" class="gallery-deco-left"  alt="" aria-hidden="true" />
+        <img src="images/dino-amor-verde.png" class="gallery-deco-left"  alt="" aria-hidden="true" />
         <div class="gallery-header-text">
           <span class="gallery-tag">Nuestros momentos</span>
           <h2 class="gallery-title">Un año de recuerdos</h2>
           <div class="divider"></div>
         </div>
-        <img src="../images/fantasma-amor-2.webp" class="gallery-deco-right" alt="" aria-hidden="true" />
+        <img src="images/fantasma-amor-2.webp" class="gallery-deco-right" alt="" aria-hidden="true" />
       </div>
 
       <!-- Navegación de meses con flechas -->

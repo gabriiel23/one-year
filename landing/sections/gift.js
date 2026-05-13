@@ -10,16 +10,16 @@ export function initGift() {
     <div class="gift-wrapper section">
 
       <!-- Decoraciones flotantes de fondo -->
-      <img src="../images/huella-dino-2.webp"  class="deco-float gift-bg-deco-1" alt="" aria-hidden="true" />
-      <img src="../images/dino-azul.png"       class="deco-float gift-bg-deco-2" alt="" aria-hidden="true" />
-      <img src="../images/fantasma-2.png"      class="deco-float gift-bg-deco-3" alt="" aria-hidden="true" />
-      <img src="../images/corazon.webp"        class="deco-float gift-bg-deco-4" alt="" aria-hidden="true" />
-      <img src="../images/humo-fantasma.webp"  class="deco-float gift-bg-deco-5" alt="" aria-hidden="true" />
-      <img src="../images/dino-verde.png"      class="deco-float gift-bg-deco-6" alt="" aria-hidden="true" />
+      <img src="images/huella-dino-2.webp"  class="deco-float gift-bg-deco-1" alt="" aria-hidden="true" />
+      <img src="images/dino-azul.png"       class="deco-float gift-bg-deco-2" alt="" aria-hidden="true" />
+      <img src="images/fantasma-2.png"      class="deco-float gift-bg-deco-3" alt="" aria-hidden="true" />
+      <img src="images/corazon.webp"        class="deco-float gift-bg-deco-4" alt="" aria-hidden="true" />
+      <img src="images/humo-fantasma.webp"  class="deco-float gift-bg-deco-5" alt="" aria-hidden="true" />
+      <img src="images/dino-verde.png"      class="deco-float gift-bg-deco-6" alt="" aria-hidden="true" />
 
       <!-- Header -->
       <div class="gift-header">
-        <img src="../images/dino-naranja.png" class="gift-deco-left"  alt="" aria-hidden="true" />
+        <img src="images/dino-naranja.png" class="gift-deco-left"  alt="" aria-hidden="true" />
         <div class="gift-header-text">
           <span class="gift-tag">Algo especial para ti</span>
           <h2 class="gift-title">Tu regalo 🎁</h2>
@@ -28,7 +28,7 @@ export function initGift() {
             Hay algo esperándote...<br/>sigue las instrucciones para encontrarlo.
           </p>
         </div>
-        <img src="../images/fantasma-amor-3.webp" class="gift-deco-right" alt="" aria-hidden="true" />
+        <img src="images/fantasma-amor-3.webp" class="gift-deco-right" alt="" aria-hidden="true" />
       </div>
 
       <!-- Caja de regalo animada -->
@@ -114,12 +114,12 @@ export function initGift() {
         <!-- Mensaje final -->
         <div class="gift-final" id="gift-final">
           <div class="gift-final-inner">
-            <img src="../images/dino-amor-rojo.png" class="gift-final-dino" alt="" aria-hidden="true" />
+            <img src="images/dino-amor-rojo.png" class="gift-final-dino" alt="" aria-hidden="true" />
             <p class="gift-final-text">
               Ojalá te guste mucho, amor. Cada vez que juegues,
               recuerda que lo elegí pensando en ti. ❤️
             </p>
-            <img src="../images/fantasma-amor-1.png" class="gift-final-ghost" alt="" aria-hidden="true" />
+            <img src="images/fantasma-amor-1.png" class="gift-final-ghost" alt="" aria-hidden="true" />
           </div>
         </div>
 

@@ -10,21 +10,21 @@ export function initLetter() {
     <div class="letter-wrapper section">
 
       <!-- Decoraciones flotantes de fondo -->
-      <img src="../images/corazones.webp"       class="deco-float letter-bg-deco-1" alt="" aria-hidden="true" />
-      <img src="../images/humo-fantasma.webp"   class="deco-float letter-bg-deco-2" alt="" aria-hidden="true" />
-      <img src="../images/corazon.webp"         class="deco-float letter-bg-deco-3" alt="" aria-hidden="true" />
-      <img src="../images/dino-naranja.png"     class="deco-float letter-bg-deco-4" alt="" aria-hidden="true" />
-      <img src="../images/humo-fantasma-2.webp" class="deco-float letter-bg-deco-5" alt="" aria-hidden="true" />
-      <img src="../images/huella-dino-2.webp"  class="deco-float letter-bg-deco-6" alt="" aria-hidden="true" />
+      <img src="images/corazones.webp"       class="deco-float letter-bg-deco-1" alt="" aria-hidden="true" />
+      <img src="images/humo-fantasma.webp"   class="deco-float letter-bg-deco-2" alt="" aria-hidden="true" />
+      <img src="images/corazon.webp"         class="deco-float letter-bg-deco-3" alt="" aria-hidden="true" />
+      <img src="images/dino-naranja.png"     class="deco-float letter-bg-deco-4" alt="" aria-hidden="true" />
+      <img src="images/humo-fantasma-2.webp" class="deco-float letter-bg-deco-5" alt="" aria-hidden="true" />
+      <img src="images/huella-dino-2.webp"  class="deco-float letter-bg-deco-6" alt="" aria-hidden="true" />
 
       <div class="letter-header">
-        <img src="../images/fantasma-amor-1.png" class="letter-deco letter-deco-left" alt="" aria-hidden="true" />
+        <img src="images/fantasma-amor-1.png" class="letter-deco letter-deco-left" alt="" aria-hidden="true" />
         <div class="letter-header-text">
           <span class="letter-tag">Para ti, con amor</span>
           <h2 class="letter-title">Una carta de mi corazón</h2>
           <div class="divider"></div>
         </div>
-        <img src="../images/dino-amor-rojo.png" class="letter-deco letter-deco-right" alt="" aria-hidden="true" />
+        <img src="images/dino-amor-rojo.png" class="letter-deco letter-deco-right" alt="" aria-hidden="true" />
       </div>
 
       <!-- Sobre / envelope -->
@@ -50,7 +50,7 @@ export function initLetter() {
         <div class="letter-card-inner">
 
           <div class="letter-greeting">
-            <img src="../images/fantasma-emoji.png" class="letter-emoji-deco" alt="" aria-hidden="true" />
+            <img src="images/fantasma-emoji.png" class="letter-emoji-deco" alt="" aria-hidden="true" />
             <p class="letter-date">13 de Mayo, 2026</p>
           </div>
 
