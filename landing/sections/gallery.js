@@ -20,8 +20,8 @@ export function initGallery() {
       <div class="gallery-header">
         <img src="images/dino-amor-verde.png" class="gallery-deco-left"  alt="" aria-hidden="true" />
         <div class="gallery-header-text">
-          <span class="gallery-tag">Nuestros momentos</span>
-          <h2 class="gallery-title">Un año de recuerdos</h2>
+          <span class="gallery-tag">Algunos momentos</span>
+          <h2 class="gallery-title">Y muchos mas en nuestros corazones</h2>
           <div class="divider"></div>
         </div>
         <img src="images/fantasma-amor-2.webp" class="gallery-deco-right" alt="" aria-hidden="true" />
@@ -105,6 +105,7 @@ export function initGallery() {
         <div class="final-nav-header">
           <span class="final-tag">Esto no acaba aun amorcitooo</span>
           <h2 class="final-title">Todavia hay algo mas que mostrarte</h2>
+          <h2 class="letter-title">Primero abre la cartita, luego el regalito</h2>
           <div class="divider"></div>
         </div>
 
@@ -138,8 +139,14 @@ export function initGallery() {
       <button class="lightbox-close" id="lightbox-close">✕</button>
       <button class="lightbox-prev"  id="lightbox-prev">‹</button>
       <button class="lightbox-next"  id="lightbox-next">›</button>
+            
+      <!-- Skeleton para el lightbox -->
+      <div class="lightbox-skeleton" id="lightbox-skeleton">
+        <div class="skeleton-shimmer"></div>
+      </div>
+
       <div class="lightbox-img-wrap" id="lightbox-img-wrap">
-        <img class="lightbox-img" id="lightbox-img" src="" alt="" />
+        <img class="lightbox-img" id="lightbox-img" src="" alt="" style="opacity: 0;" />
       </div>
       <div class="lightbox-counter" id="lightbox-counter"></div>
     </div>
@@ -429,6 +436,11 @@ function _openLightbox(index) {
     const lb = document.getElementById("lightbox");
     const img = document.getElementById("lightbox-img");
     const wrap = document.getElementById("lightbox-img-wrap");
+    const skeleton = document.getElementById("lightbox-skeleton");
+
+    // Reset visual y mostrar skeleton
+    img.style.opacity = "0";
+    if (skeleton) skeleton.style.display = "flex";
 
     img.src = _buildUrl(currentPhotos[index].public_id, 1400);
     wrap.style.transform = "scale(1)";
@@ -456,14 +468,14 @@ function _navigateLightbox(dir) {
 
     const img = document.getElementById("lightbox-img");
     const wrap = document.getElementById("lightbox-img-wrap");
+    const skeleton = document.getElementById("lightbox-skeleton");
 
     zoomLevel = 1;
     wrap.style.transform = "scale(1)";
 
-    gsap.fromTo(img,
-        { opacity: 0, x: dir * 40 },
-        { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }
-    );
+    // Mostrar skeleton y ocultar imagen actual
+    img.style.opacity = "0";
+    if (skeleton) skeleton.style.display = "flex";
 
     img.src = _buildUrl(currentPhotos[lightboxIndex].public_id, 1400);
     _updateLightboxCounter();
@@ -475,6 +487,15 @@ function _updateLightboxCounter() {
 }
 
 function _setupLightbox() {
+    const img = document.getElementById("lightbox-img");
+    const skeleton = document.getElementById("lightbox-skeleton");
+
+    // Evento de carga de imagen
+    img.addEventListener("load", () => {
+        if (skeleton) skeleton.style.display = "none";
+        gsap.to(img, { opacity: 1, duration: 0.4, ease: "power2.out" });
+    });
+
     document.getElementById("lightbox-close").addEventListener("click", _closeLightbox);
     document.getElementById("lightbox-prev").addEventListener("click", () => _navigateLightbox(-1));
     document.getElementById("lightbox-next").addEventListener("click", () => _navigateLightbox(1));
@@ -499,11 +520,13 @@ function _setupLightbox() {
 
     let touchStartX = 0;
     const lb = document.getElementById("lightbox");
-    lb.addEventListener("touchstart", e => { touchStartX = e.touches[0].clientX; });
-    lb.addEventListener("touchend", e => {
-        const diff = touchStartX - e.changedTouches[0].clientX;
-        if (Math.abs(diff) > 50) _navigateLightbox(diff > 0 ? 1 : -1);
-    });
+    if (lb) {
+        lb.addEventListener("touchstart", e => { touchStartX = e.touches[0].clientX; });
+        lb.addEventListener("touchend", e => {
+            const diff = touchStartX - e.changedTouches[0].clientX;
+            if (Math.abs(diff) > 50) _navigateLightbox(diff > 0 ? 1 : -1);
+        });
+    }
 }
 
 // --------------------------------------------

@@ -11,7 +11,7 @@ export const MONTHS = [
         folder: "mayo",
         label: "Mayo 2025",
         emoji: "🌸",
-        caption: "Aquí va tu texto de mayo... el mes que todo empezó.",
+        caption: "El mes que todo empezó, cuando tabas churonsita toda hermosaa. Y obviamente, cuando fuimos a comer heladito (el de oreo es el MEJOR). ❤️ ",
         photos: [
             "v1778465335/IMG-20250514-WA0000_yllpua",
             "v1778465334/IMG-20250519-WA0022_q8x45v",
@@ -22,7 +22,7 @@ export const MONTHS = [
         folder: "junio",
         label: "Junio 2025",
         emoji: "☀️",
-        caption: "Aquí va tu texto de junio...",
+        caption: "Estes mes fue muy especial amorcito, porque fue tu cumplee, si bien no la pudimos pasar juntitos, fue muy bonito, ¿Porque no tengo fotos de eso? jaja, pero bueno hay fotitos con los chaifons, y la obra de arte de nuestros ojitos amorcitoo ❤️",
         photos: [
             "v1778472796/IMG-20250623-WA0004_rajwpo",
             "v1778472796/IMG_20250601_171123_asqfxz",
@@ -35,7 +35,7 @@ export const MONTHS = [
         folder: "julio",
         label: "Julio 2025",
         emoji: "🌊",
-        caption: "Aquí va tu texto de julio...",
+        caption: "Julio de fotooones, que se repita amorcito, que se repitaa ❤️",
         photos: [
             "v1778472797/IMG_20250713_181537_shjons",
             "v1778465905/IMG_20250728_183000_m1dgsd",
@@ -49,7 +49,7 @@ export const MONTHS = [
         folder: "agosto",
         label: "Agosto 2025",
         emoji: "🌻",
-        caption: "Aquí va tu texto de agosto...",
+        caption: "Que mujer tan preciosoota, tan linda con su mascarilla y sus flores amarillas ❤️",
         photos: [
             "v1778465898/IMG-20250817-WA0031_wcrboy",
             "v1778465884/IMG-20250817-WA0029_gz9q2d",
@@ -63,7 +63,7 @@ export const MONTHS = [
         folder: "septiembre",
         label: "Septiembre 2025",
         emoji: "🍂",
-        caption: "Aquí va tu texto de septiembre...",
+        caption: "Que bonito mes amorctio (como todos), me acuerdo que ahi te enseñe a jugar fuvol 😎, y esta de ver otra peli con canguilitoou",
         photos: [
             "v1778465880/IMG_20250905_165946_028_suvhsc",
             "v1778465887/IMG_20250905_165828_446_nl3jpl",
@@ -79,7 +79,7 @@ export const MONTHS = [
         folder: "octubre",
         label: "Octubre 2025",
         emoji: "🎃",
-        caption: "Aquí va tu texto de octubre...",
+        caption: "Todo este mes esperamos para ir al Jalowin, y fuimooss amorcito, es un recuerdo muy bonito haberme disfrazado por primera vez junto a mi mujercita linda ❤️. Ojooo con cuellito jaja",
         photos: [
             "v1778465877/IMG-20251101-WA0009_ti79si",
             "v1778465907/IMG_20251013_214826_btoh8d",
@@ -94,7 +94,7 @@ export const MONTHS = [
         folder: "noviembre",
         label: "Noviembre 2025",
         emoji: "🍁",
-        caption: "Aquí va tu texto de noviembre...",
+        caption: "Este mes hicimos muchas cosas, y me incluiste con tu familia amorcito, eso fue muy especial para mii ❤️. Las artes fueron la excusa perfecta para pasarla juntitoooos ❤️",
         photos: [
             "v1778466363/IMG_20251114_222237_951_nl27ft",
             "v1778466384/IMG_20251123_204704_609_rfg7xm",
@@ -108,7 +108,7 @@ export const MONTHS = [
         folder: "diciembre",
         label: "Diciembre 2025",
         emoji: "❄️",
-        caption: "Aquí va tu texto de diciembre...",
+        caption: "Mi amorcito con su buzo navideño, si bien no pudimos pasar navidad juntitos :c, fue un mes muy bonito amorcito, recuerdo que nos fuimos de compras, y compramos el regalo para papa suegro 👻",
         photos: [
             "v1778466362/IMG_20251213_191002_135_dwozwi",
             "v1778466363/IMG_20251230_194203_736_frge1d",
@@ -122,7 +122,7 @@ export const MONTHS = [
         folder: "enero",
         label: "Enero 2026",
         emoji: "🎆",
-        caption: "Aquí va tu texto de enero...",
+        caption: "Enero del postree amorcito, ya no me dices nada de hacer postres, aunquesea otra gelatina, pero hay que hacer algoo",
         photos: [
             "v1778466378/IMG_20260113_144815_011_bjkwxw",
             "v1778471937/image_ryoats",
@@ -136,7 +136,7 @@ export const MONTHS = [
         folder: "febrero",
         label: "Febrero 2026",
         emoji: "💝",
-        caption: "Aquí va tu texto de febrero...",
+        caption: "Este mes me hiciste muy feliz amorcito, si bien las cosas estaban complicadas por dias, con tu amor y tus detalles me hiciste muy feliz amorcito, gracias por celebrarme mi cumple amorcito, siempre lo recordaree, y te lo devolvere con todo mi amor ❤️",
         photos: [
             "v1778466279/IMG_20260222_215515_309_kfygwl",
             "v1778466381/IMG_20260227_212315_469_rxz5yb",
@@ -156,7 +156,7 @@ export const MONTHS = [
         folder: "marzo",
         label: "Marzo 2026",
         emoji: "🌷",
-        caption: "Aquí va tu texto de marzo...",
+        caption: "Que mes complicado amorcito, no? Llegamos al punto de alejarnos un tiempo, pero creeme amorcito que sin ti la vida tiene un color oscuro, pero tal como en las fotos, ese dia fue muy bonito porque volvimos a brillar",
         photos: [
             "v1778466280/IMG_20260301_174619_990_unirjd",
             "v1778466282/IMG_20260301_173653_666_itvmnm"
@@ -166,7 +166,7 @@ export const MONTHS = [
         folder: "abril",
         label: "Abril 2026",
         emoji: "🌺",
-        caption: "Aquí va tu texto de abril...",
+        caption: "El amor no es facil, pero juntos lo superamos amorcito, no me arrepiento jamas de haberte elegido. Te amo mucho amorcito y espero que podamos crear mas recuerdos. \n Y este es el ultimo mes que decidi poner, porque el de ahora, lo vamos a vivir amorcitooo ❤️",
         photos: [
             "v1778471934/IMG_20260403_173807_975_eaciry",
             "v1778471928/IMG_20260403_174126_240_quzf7o",

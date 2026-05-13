@@ -74,7 +74,7 @@ body {
     left: 0;
     width: 32px; /* Ajusta el tamaño que desees aquí */
     height: 32px;
-    background-image: url('../images/cursor.png');
+    background-image: url('images/cursor.png');
     background-size: contain;
     background-repeat: no-repeat;
     pointer-events: none; /* Importante: que no interfiera con los clics */
@@ -87,7 +87,7 @@ body {
 #custom-cursor.hover {
     width: 40px;
     height: 40px;
-    background-image: url('../images/cursor-hover.png');
+    background-image: url('images/cursor-hover.png');
 }
 
 /* Ocultar en dispositivos táctiles si es necesario */
@@ -1497,7 +1497,43 @@ p {
     display: flex;
 }
 
+.lightbox-skeleton {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80vw;
+    height: 60vh;
+    background: var(--color-bg-card);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.skeleton-shimmer {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.05) 50%,
+        rgba(255, 255, 255, 0) 100%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+}
+
 .lightbox-img-wrap {
+    position: relative;
+    z-index: 2;
     max-width: 90vw;
     max-height: 80vh;
     transition: transform 0.1s ease;

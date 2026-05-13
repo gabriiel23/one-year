@@ -20,7 +20,7 @@ export function initLetter() {
       <div class="letter-header">
         <img src="images/fantasma-amor-1.png" class="letter-deco letter-deco-left" alt="" aria-hidden="true" />
         <div class="letter-header-text">
-          <span class="letter-tag">Para ti, con amor</span>
+          <span class="letter-tag">Para ti amorcito</span>
           <h2 class="letter-title">Una carta de mi corazón</h2>
           <div class="divider"></div>
         </div>
@@ -55,33 +55,44 @@ export function initLetter() {
           </div>
 
           <div class="letter-body">
-            <p class="letter-salutation">Mi amor,</p>
+            <p class="letter-salutation">Mi amorcito,</p>
 
             <p>
-              Hace un año, sin saberlo del todo, empezó algo que hoy es una de las
-              cosas más bonitas que tengo en mi vida. Tú.
+              Desde el mes pasado estaba pensando en que podia hacer, y es raro porque estabamos teniendo muchos conflictos y no sabia con certeza si este dia llegaria, pero aun asi no me importo y decidi ir haciendo todo esto, porque creo que inconsientemete siempre tengo fe en que lo nuestro va a estar bien amorcito. 
             </p>
 
             <p>
-              Contigo aprendí que el amor también puede ser tranquilo, divertido
-              y lleno de pequeños momentos que, sin darse cuenta, se vuelven los
-              más importantes.
+              Y asi, llego el diaa mi vida, no se que decirte amorcito que no te haya dicho, la verdad es que me siento muy feliz de estar contigo y de poder celebrar este dia tan especial, eres la mejor persona que he conocido y te amo mas de lo que te imaginas.
             </p>
 
             <p>
-              Gracias por tu paciencia, por tus abrazos, por reírte de mis cosas
-              raras y por dejarme ser parte de las tuyas.
+              Se que a veces soy complicado amorcito, lo se, pero creeme que detras de todo el "berrinche" que pueda hacer, hay un hombrecito que te ama muchisimo y que con un poco de tiempo, se le pasa lo bravo jaja. 
+            </p>
+            
+            <p>
+              Estoy seguro amorcito de que vamos a tener dias dificiles, pero estoy mas seguro de que vamos a tener muchos dias hermosos, y por esos dias creo que vale la pena todo esto amorcito, creo que las cosas complicadas que nos han pasado, han servido para hacer mas fuerte nuestra relacion. 
             </p>
 
             <p>
-              Este año fue solo el primero de muchos que quiero vivir contigo.
-              No sé qué nos espera, pero sé que contigo, lo que sea, va a estar bien.
+              Esto que hago es poco comparado con todo lo que significas para mi, espero un dia poderte dar el mundo entero, porque tu amorcito, tu lo mereces todo. 
+            </p>
+
+            <p>
+              Quiero que sepas amorcito que no me arrepiento de nada, de cada risa, de cada llanto, de cada momento que he pasado contigo, todo ha valido la pena, y espero que podamos tener muchos momentos mas juntos, que nuestro amor sea mas fuerte que cualquier cosa. 
+            </p>
+
+            <p>
+              Espero que te guste este regalito amorcito, lo hice con todo mi amor, espero que cada detalle te haga sonreir como tu me haces sonreir a mi todos los dias. TE AMO MUCHISIMO MI AMOORCITOOO ❤️ 
             </p>
 
             <p class="letter-closing">
-              Con todo mi amor,<br/>
-              <span class="letter-signature">Tu novio 👻</span>
+              Con muchisimo amor,<br/>
+              <span class="letter-signature">Tu noviecito 👻</span>
             </p>
+
+            <div class="letter-greeting">
+              <p class="letter-date">Ahora si, anda a abrir la cajita 🎁</p>
+            </div>
           </div>
 
         </div>

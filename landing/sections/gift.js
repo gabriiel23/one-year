@@ -22,10 +22,10 @@ export function initGift() {
         <img src="images/dino-naranja.png" class="gift-deco-left"  alt="" aria-hidden="true" />
         <div class="gift-header-text">
           <span class="gift-tag">Algo especial para ti</span>
-          <h2 class="gift-title">Tu regalo 🎁</h2>
+          <h2 class="gift-title">Un regalito 🎁</h2>
           <div class="divider"></div>
           <p class="gift-subtitle">
-            Hay algo esperándote...<br/>sigue las instrucciones para encontrarlo.
+            Para llegar al regalo...<br/>sigue las instrucciones amorcitoo.
           </p>
         </div>
         <img src="images/fantasma-amor-3.webp" class="gift-deco-right" alt="" aria-hidden="true" />
@@ -52,10 +52,8 @@ export function initGift() {
       <div class="gift-instructions" id="gift-instructions">
 
         <div class="gift-intro-card">
-          <span class="gift-intro-icon">🎮</span>
           <p class="gift-intro-text">
-            Te conseguí algo que sé que vas a amar.<br/>
-            Sigue estos pasos para encontrarlo:
+            Como estas en la compu (eso espero), vamos a ir paso a paso para que llegues al regalito amor de mi vida.
           </p>
         </div>
 
@@ -66,7 +64,7 @@ export function initGift() {
             <div class="step-content">
               <h4 class="step-title">Abre el explorador de archivos</h4>
               <p class="step-desc">
-                En tu computadora, abre el explorador de archivos
+                En la compu, abre el explorador de archivos
                 (puedes presionar <kbd>Win + E</kbd> en Windows).
               </p>
             </div>
@@ -76,10 +74,9 @@ export function initGift() {
           <div class="gift-step" data-step="2">
             <div class="step-number">2</div>
             <div class="step-content">
-              <h4 class="step-title">Ve al disco o carpeta compartida</h4>
+              <h4 class="step-title">Ve a los Documentos</h4>
               <p class="step-desc">
-                Busca la unidad o carpeta donde te compartí el archivo.
-                Puede ser un disco externo, una carpeta en red, o donde acordamos.
+                Busca en "Documentos" y entra a la carpeta "My Games"
               </p>
             </div>
             <div class="step-icon">💾</div>
@@ -88,10 +85,9 @@ export function initGift() {
           <div class="gift-step" data-step="3">
             <div class="step-number">3</div>
             <div class="step-content">
-              <h4 class="step-title">Busca la carpeta <span class="step-highlight">"Para ti ❤️"</span></h4>
+              <h4 class="step-title">Busca la carpeta <span class="step-highlight">"El Regalitoou ❤️"</span></h4>
               <p class="step-desc">
-                Dentro encontrarás una carpeta con ese nombre.
-                Ábrela — ahí está todo lo que necesitas.
+                Dentro encontrarás otra carpeta, ábrela.
               </p>
             </div>
             <div class="step-icon">❤️</div>
@@ -100,10 +96,10 @@ export function initGift() {
           <div class="gift-step" data-step="4">
             <div class="step-number">4</div>
             <div class="step-content">
-              <h4 class="step-title">Encuentra <span class="step-highlight">Resident Evil</span></h4>
+              <h4 class="step-title">Abre las carpetitas </h4>
               <p class="step-desc">
-                Dentro de la carpeta verás el juego. Instálalo, ábrelo,
-                y disfrútalo mucho — lo mereces. 🎮
+                Abre las carpetas en cadena amorcito jaja, al final vas a encontrar el regalito, 
+                disfrútalo mucho — lo mereces amorcito. 🎮
               </p>
             </div>
             <div class="step-icon">🧟</div>
@@ -116,8 +112,7 @@ export function initGift() {
           <div class="gift-final-inner">
             <img src="images/dino-amor-rojo.png" class="gift-final-dino" alt="" aria-hidden="true" />
             <p class="gift-final-text">
-              Ojalá te guste mucho, amor. Cada vez que juegues,
-              recuerda que lo elegí pensando en ti. ❤️
+              Ojalá te guste mucho, amorcito. ❤️
             </p>
             <img src="images/fantasma-amor-1.png" class="gift-final-ghost" alt="" aria-hidden="true" />
           </div>

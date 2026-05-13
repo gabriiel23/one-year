@@ -32,17 +32,14 @@ export function initHome() {
           <span>13 Mayo 2026</span>
         </div>
 
-        <h1 class="home-title">Un año contigo</h1>
+        <h1 class="home-title">Llego el año amorcitoo!</h1>
         <div class="divider"></div>
 
         <!-- FILA PRINCIPAL: TEXTO + COLLAGE -->
         <div class="home-main-row">
           <div class="home-text-column">
             <p class="home-description">
-              Este año ha sido el viaje más increíble de mi vida. 
-              Cada momento que hemos pasado juntos, desde las risas más tontas 
-              hasta los días más tranquilos, han construido lo que somos hoy. 
-              Gracias por elegirme cada día. ❤️
+              Este año a sido bueno amorcito, hemos llorado, hemos reido, nos hemos enojado, nos hemos perdonado y lo mas importante seguimos juntos. Te amo con todo mi corazon y siempre seras lo mas importante para mi, porque contigo la vida es mas bonita mi amorcito. ❤️
             </p>
           </div>
           
@@ -55,10 +52,10 @@ export function initHome() {
         </div>
 
         <p class="home-subtitle">
-          Cada segundo a tu lado es un regalo que atesoro.
+          Hace un año no sabiamos que nos esperaba, pero miranos amorcito, seguimos aqui.
         </p>
 
-        <!-- CONTADOR DETALLADO (Compacto) -->
+        <!-- CONTADOR DETALLADO (Compacto) --> 
         <div class="detailed-counter" id="detailed-counter">
             <div class="counter-box"><span id="count-months">-</span><label>Meses</label></div>
             <div class="counter-box"><span id="count-weeks">-</span><label>Sem.</label></div>
